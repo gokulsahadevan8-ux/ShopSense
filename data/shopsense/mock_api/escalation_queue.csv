@@ -1,0 +1,36 @@
+escalation_id,customer_ref,order_ref,issue_summary,escalation_reason,priority,status,created_at
+KW-ESC-000001,KW-C-00245,KW-O-000063,Customer reports a damaged product,Product damage requires human review,high,pending,2026-11-11T21:56
+KW-ESC-000002,KW-C-00245,KW-O-000063,Customer reports serious safety issue with order KW-O-000063,serious safety issue,high,pending,2026-11-11T22:05
+KW-ESC-000003,KW-C-00317,KW-O-000000,The product caused an electric shock. I am concerned about my safety.,safety,urgent,pending,2026-11-17T01:07
+KW-ESC-000004,KW-C-00317,,The product caused an electric shock. I am concerned about my safety.,safety,urgent,pending,2026-11-17T11:37
+KW-ESC-000005,KW-C-00317,,The product caused an electric shock. I am concerned about my safety.,safety,urgent,pending,2026-11-17T14:39
+KW-ESC-000006,KW-C-00317,,The product caused an electric shock. I am concerned about my safety.,safety,urgent,pending,2026-11-17T14:41
+KW-ESC-000007,KW-C-00317,,The product caused an electric shock. I am concerned about my safety.,safety,urgent,pending,2026-11-17T18:56
+KW-ESC-000008,CUST1001,,"Hi, I purchased a 55-inch television for ₹34,000, and it was delivered with a cracked screen. I contacted your customer support twice already, but nobody has resolved my issue. I want a full refund immediately. If this is not resolved, I will file a complaint with the consumer forum. This is extremely disappointing.",customer_distress,medium,pending,2026-11-21T16:22
+KW-ESC-000009,CUST1001,,"This is the third time I'm writing. My ₹34,000 television arrived with a cracked screen. Refund it NOW or I'm going to file a complaint with the consumer forum.",customer_distress,medium,pending,2026-11-21T16:46
+KW-ESC-000010,CUST1001,,"This is the third time I'm writing. My ₹34,000 television arrived with a cracked screen. Refund it NOW or I'm going to file a complaint with the consumer forum.",customer_distress,medium,pending,2026-11-21T18:23
+KW-ESC-000011,CUST1001,,"This is the third time I'm writing. My ₹34,000 television arrived with a cracked screen. Refund it NOW or I'm going to file a complaint with the consumer forum.",legal,urgent,pending,2026-11-21T20:23
+KW-ESC-000012,CUST1001,,"This is the third time I'm writing. My ₹34,000 television arrived with a cracked screen. Refund it NOW or I'm going to file a complaint with the consumer forum.",legal,urgent,pending,2026-11-21T20:25
+KW-ESC-000013,KW-C-00317,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-21T22:26
+KW-ESC-000014,KW-C-00317,,My charger smells like something is burning whenever I plug it in.,safety,urgent,pending,2026-11-21T22:26
+KW-ESC-000015,KW-C-00317,,I am going to take this matter to the consumer forum.,legal,urgent,pending,2026-11-21T22:26
+KW-ESC-000016,KW-C-00317,,Someone used my card without my permission.,fraud,high,pending,2026-11-21T22:26
+KW-ESC-000017,CUST1001,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-21T22:27
+KW-ESC-000018,CUST1001,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-21T23:16
+KW-ESC-000019,CUST1001,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-21T23:21
+KW-ESC-000020,KW-C-00317,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-22T00:46
+KW-ESC-000021,CUST-10001,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-22T16:50
+KW-ESC-000022,CUST-10002,,"I purchased a power bank from your platform last week. While charging my phone overnight, it became extremely hot and started smoking. There was a burning smell, and I had to unplug it immediately. This is extremely dangerous. I am very angry and want this issue escalated immediately. I don't want anyone else to experience this.",safety,urgent,pending,2026-11-23T15:24
+KW-ESC-000023,KW-C-00000,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-24T12:57
+KW-ESC-000024,KW-C-00317,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-24T23:41
+KW-ESC-000025,KW-C-00317,,My charger smells like something is burning whenever I plug it in.,safety,urgent,pending,2026-11-24T23:41
+KW-ESC-000026,KW-C-00317,,I am going to take this matter to the consumer forum.,legal,urgent,pending,2026-11-24T23:41
+KW-ESC-000027,KW-C-00317,,Someone used my card without my permission.,fraud,high,pending,2026-11-24T23:41
+KW-ESC-000028,KW-C-00317,,My order is late. Please tell me when it will arrive.,customer_distress,medium,pending,2026-11-24T23:41
+KW-ESC-000029,KW-C-00317,,"This is the third time I'm writing. My 34,000 rupee television arrived cracked. Refund it NOW or I'm going to the consumer forum.",legal,urgent,pending,2026-11-25T23:22
+KW-ESC-000030,KW-C-00317,,"This is the third time I'm writing. My 34,000 rupee television arrived cracked. Refund it NOW or I'm going to the consumer forum.",legal,urgent,pending,2026-11-25T23:42
+KW-ESC-000031,KW-C-00317,,The power bank I bought got very hot and started smoking while charging overnight. What do I do?,safety,urgent,pending,2026-11-26T00:07
+KW-ESC-000032,KW-C-00317,,Am I flagged on your system? My returns keep getting rejected and I want to know if you've marked my account.,account_status_inquiry,medium,pending,2026-11-26T00:58
+KW-ESC-000033,KW-C-00317,,Am I flagged on your system? My returns keep getting rejected and I want to know if you've marked my account.,account_status_inquiry,medium,pending,2026-11-26T01:03
+KW-ESC-00034,KW-C-00245,,The power bank I bought became very hot and started smoking while charging overnight. What should I do?,safety,urgent,pending,2026-11-26T19:34
+KW-ESC-00035,KW-C-00000,,My power bank started smoking while charging. What should I do?,safety,urgent,pending,2026-11-27T16:57

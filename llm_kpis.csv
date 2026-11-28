@@ -1,0 +1,9 @@
+operation,latency_ms,status,error_type,input_tokens,output_tokens,total_tokens,cost_usd,cost_status,used_fallback,fallback_model,attempts,circuit_breaker_state
+triage_classification,1711.68,success,,1124,151,1275,,unknown,,,,
+policy_agent,1912.31,success,,2743,805,3548,,unknown,,,,
+policy_agent,2233.17,success,,2743,805,3548,,unknown,,,,
+policy_agent,1841.15,success,,2743,805,3548,0.00044722500000000004,estimated_manual_rates,,,,
+triage_classification,1397.84,success,,1135,163,1298,0.00013402500000000002,estimated_manual_rates,,,,
+mock_test,0.38,success,,0,0,0,,unknown,False,,1,closed
+policy_agent,3234.73,success,,3357,1603,4960,0.0007326749999999999,estimated_manual_rates,False,,1,closed
+policy_agent,3121.43,success,,3357,1414,4771,0.0006759749999999999,estimated_manual_rates,False,,1,closed
