@@ -222,7 +222,7 @@ The API implementation is located at:
 
 `app/main.py`
 
-The application exposes four endpoints.
+The application exposes five endpoints.
 
 | Method | Endpoint | Purpose |
 |---|---|---|
@@ -230,6 +230,7 @@ The application exposes four endpoints.
 | POST | `/tickets` | Submit a new customer ticket |
 | GET | `/tickets/{ticket_id}` | Retrieve ticket and workflow state |
 | POST | `/tickets/{ticket_id}/approval` | Submit a human approval decision |
+| POST | `/tickets/{ticket_id}/messages` | Add a follow-up message to an existing ticket |
 
 ### Starting the API server
 
@@ -251,7 +252,6 @@ The Swagger interface can be used to submit tickets, retrieve ticket details and
 
 ```json
 {
-  "ticket_id": "SHOP-API-001",
   "customer_id": "CUST-1001",
   "customer_message": "I purchased a furniture item from Kartway. What is the return window?"
 }
@@ -335,11 +335,6 @@ python -m venv .venv
 ```cmd
 python -m pip install -r requirements.txt
 ```
-
-FastAPI and Uvicorn are also required:
-
-```cmd
-python -m pip install fastapi "uvicorn[standard]"
 ```
 
 ### Step 3: Configure environment variables
